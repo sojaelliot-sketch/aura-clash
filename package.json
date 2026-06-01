@@ -1,0 +1,43 @@
+{
+  "name": "aura-clash",
+  "version": "2.0.0",
+  "description": "Aura Clash: Shonen Showdown \u2014 A real-time multiplayer arena fighter with offline AI bot mode",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "test": "jest",
+    "lint": "eslint server/src client/src --ext .js",
+    "format": "prettier --write \"**/*.{js,json,md}\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/aura-clash.git"
+  },
+  "keywords": [
+    "multiplayer",
+    "game",
+    "websocket",
+    "arena-fighter",
+    "shonen",
+    "real-time"
+  ],
+  "author": "YOUR_NAME",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.0",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
